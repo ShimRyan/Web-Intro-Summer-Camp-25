@@ -62,7 +62,7 @@
 </script>
 
 <div style="height: 600px;" class="bg-green-400">
-	<div class="m-5 text-center text-2xl font-bold">HORSE RACING GAME</div>
+	<div class="mt-5 mb-5 text-center text-2xl font-bold">HORSE RACING GAME</div>
 	<Button text={'Progress'} fn={progress}></Button>
 	<Button text={'Reset'} fn={reset}></Button>
 	<div class="py-10 pr-10">

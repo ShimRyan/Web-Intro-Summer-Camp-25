@@ -119,7 +119,6 @@
 		<!-- Title Text (no parallax - stays fixed) -->
 		<div class="relative z-20 text-center text-white">
 			<h1 class="mb-4 text-6xl font-bold drop-shadow-lg">Ryan's Portfolio</h1>
-			<p class="text-xl opacity-90 drop-shadow">Scroll down to explore the parallax effect</p>
 			<div class="mt-8 animate-bounce">
 				<svg class="mx-auto h-8 w-8" fill="currentColor" viewBox="0 0 20 20">
 					<path
@@ -144,16 +143,15 @@
 					<div class="italic" style="font-size: 15px; text-gray-400">student</div>
 				</div>
 			</div>
-			<div class="grid gap-12 md:grid-cols-2">
+			<div class="flex flex-col">
 				<div>
-					<h3 class="mt-4 mb-4 text-2xl font-semibold text-cyan-400">About Me</h3>
-					<p class="text-lg leading-relaxed text-gray-300">old</p>
-				</div>
-				<div>
-					<h3 class="mb-4 text-2xl font-semibold text-purple-400">Night Lights</h3>
+					<h3
+						class="mt-6 mb-4 flex items-center justify-center text-3xl font-semibold text-cyan-400"
+					>
+						About Me
+					</h3>
 					<p class="text-lg leading-relaxed text-gray-300">
-						As darkness falls, the city transforms into a symphony of light. Neon signs dance across
-						building facades, creating an electric atmosphere that never sleeps.
+						I am Ryan Shim and I am a rising high school 10th grade student at Portola high School.
 					</p>
 				</div>
 			</div>
@@ -167,21 +165,21 @@
 			<div class="flex flex-col space-y-5">
 				<div class="rounded-lg bg-gray-700 p-6 text-center">
 					<div class="mb-4 text-4xl"></div>
-					<h3 class="mb-3 text-xl font-semibold text-blue-400">Clicker Game</h3>
+					<h3 class="mb-5 text-2xl font-semibold text-blue-400">Clicker Game</h3>
 					<div class="overflow-hidden rounded">
 						<ClickerGame />
 					</div>
 				</div>
 				<div class="rounded-lg bg-gray-700 p-6 text-center">
 					<div class="mb-4 text-4xl"></div>
-					<h3 class="mb-3 text-xl font-semibold text-green-400">Horse Race Simulator</h3>
+					<h3 class="mb-5 text-2xl font-semibold text-green-400">Horse Race Simulator</h3>
 					<div class="overflow-hidden rounded">
 						<HorseRace />
 					</div>
 				</div>
 				<div class="rounded-lg bg-gray-700 p-6 text-center">
 					<div class="mb-4 text-4xl"></div>
-					<h3 class="mb-3 text-xl font-semibold text-pink-400">Solar System Simulator</h3>
+					<h3 class="mb-5 text-2xl font-semibold text-pink-400">Solar System Simulator</h3>
 					<div class="overflow-hidden rounded">
 						<SolarSystem />
 					</div>

@@ -47,7 +47,7 @@
 	>
 	</button>
 
-	<div class="flex w-full border text-center">
+	<div class="m-10 flex w-full border text-center">
 		<div class="flex w-1/2 flex-col">
 			<div>Click Upgrades</div>
 			<Button text="+1 - {1 * upgradeClickCost}" fn={() => upgradeClickingPower(1)} />
