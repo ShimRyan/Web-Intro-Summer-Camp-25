@@ -146,7 +146,7 @@
 			</div>
 			<div class="grid gap-12 md:grid-cols-2">
 				<div>
-					<h3 class="mb-4 text-2xl font-semibold text-cyan-400">About Me</h3>
+					<h3 class="mt-4 mb-4 text-2xl font-semibold text-cyan-400">About Me</h3>
 					<p class="text-lg leading-relaxed text-gray-300">old</p>
 				</div>
 				<div>
